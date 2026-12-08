@@ -5,18 +5,18 @@
   "main": "app.ts",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "ts-node app.ts"
+    "start": "tsx app.ts"
   },
   "keywords": [],
   "author": "",
   "license": "MIT",
   "devDependencies": {
-    "ts-node": "^10.9.2",
-    "typescript": "^5.9.3"
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
   },
   "dependencies": {
-    "@feathersjs/feathers": "^5.0.42",
-    "@feathersjs/koa": "^5.0.42",
-    "@feathersjs/socketio": "^5.0.42"
+    "@feathersjs/feathers": "^5.0.56",
+    "@feathersjs/koa": "^5.0.56",
+    "@feathersjs/socketio": "^5.0.56"
   }
 }
